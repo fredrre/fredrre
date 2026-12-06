@@ -16,7 +16,7 @@ All source repositories are currently kept private, as they are personal builds 
   * **Concept:** A web application built with **Lovable** that combines web crawling and AI-supported analysis to detect potential fraud patterns in online listings and provide actionable recommendations.
   * **Focus:** Trust & safety mechanics, automated signal evaluation, and exploring potential monetization paths.
 
-* **Custom Wedding Website** *(Full-Stack Web Build)*
+- **Custom Wedding Website (Elena & Frederic — 05.06.2027):** Mehrsprachige Einladungswebseite (DE/EN/FR) mit Gäste-Login, RSVP-System, lokaler Hintergrundmusik, Tagesablauf (Haus Herbede, Witten & Bauernhof am Mechtenberg, Essen), FAQ sowie Spotify-Playlist — Repository: `fredrre/hochzeitswebsite` *(Stand: Dezember 2026)*.
   * **Concept:** A bespoke, private wedding website built from scratch using custom **HTML/CSS/JS** and a lightweight backend with password-protected guest access.
   * **Focus:** End-to-end ownership, clean UX, privacy-first architecture, and automated guest workflows.
 
