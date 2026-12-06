@@ -1,8 +1,10 @@
 # Hi, I'm Fred
 
-I'm a **Product Person** focused on digital product management, rapid prototyping, and building practical AI-powered workflows.
+I'm a **Senior Product Manager** with **10+ years of experience** across **Automotive, Mobility, and Logistics**—spanning **Digital, Hardware, and Embedded Systems** for **SaaS, B2B, and B2C** products.
 
-Alongside my main work in digital product management, I use this space to document side projects, validate product hypotheses, and test how modern AI tools—especially **Gemini**—can accelerate discovery, prototyping, and software creation.
+Alongside my core leadership work in product management, I use this space to build side projects, validate product hypotheses, and explore how modern AI tools—especially **Gemini**—can accelerate discovery, prototyping, and end-to-end software creation.
+
+Connect with me on [LinkedIn](https://www.linkedin.com/in/fredericfl/).
 
 ---
 
@@ -27,7 +29,7 @@ All source repositories are currently kept private, as they are personal builds 
 ### How I Work
 
 * **Product-First Prototyping:** Moving quickly from problem statement to working software to test assumptions in the real world rather than on slides.
-* **AI-Augmented Execution:** Leveraging **Gemini** and AI coding environments to bridge product strategy, architecture, and hands-on implementation.
+* **AI-Augmented Execution:** Leveraging **Gemini** and AI coding environments to bridge product strategy, system thinking, and hands-on implementation.
 
 ---
 
