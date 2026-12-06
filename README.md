@@ -1,0 +1,34 @@
+# Hi, I'm Fred
+
+I'm a **Product Person** focused on digital product management, rapid prototyping, and building practical AI-powered workflows.
+
+Alongside my main work in digital product management, I use this space to document side projects, validate product hypotheses, and test how modern AI tools—especially **Gemini**—can accelerate discovery, prototyping, and software creation.
+
+---
+
+### What I'm Building & Exploring
+
+All source repositories are currently kept private, as they are personal builds or early-stage experiments. Here is what I am actively working on:
+
+* **Listing Guard** *(AI / Fraud Detection Prototype)*
+  * **Concept:** A web application built with **Lovable** that combines web crawling and AI-supported analysis to detect potential fraud patterns in online listings and provide actionable recommendations.
+  * **Focus:** Trust & safety mechanics, automated signal evaluation, and exploring potential monetization paths.
+
+* **Custom Wedding Website** *(Full-Stack Web Build)*
+  * **Concept:** A bespoke, private wedding website built from scratch using custom **HTML/CSS/JS** and a lightweight backend with password-protected guest access.
+  * **Focus:** End-to-end ownership, clean UX, privacy-first architecture, and automated guest workflows.
+
+* **Browser & Mini-Game Experiments** *(Interactive Prototypes)*
+  * **Concept:** Small arcade-style games and interactive web experiments built to test game loops, retention mechanics, and AI-assisted code generation.
+  * **Focus:** Fast iteration cycles, user engagement, and playful UX.
+
+---
+
+### How I Work
+
+* **Product-First Prototyping:** Moving quickly from problem statement to working software to test assumptions in the real world rather than on slides.
+* **AI-Augmented Execution:** Leveraging **Gemini** and AI coding environments to bridge product strategy, architecture, and hands-on implementation.
+
+---
+
+*Last updated: December 2026*
